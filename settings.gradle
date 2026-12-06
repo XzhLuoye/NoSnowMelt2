@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        // 官方源优先（GitHub Actions 在海外，最稳）
+        gradlePluginPortal()
+        // 国内镜像兜底，本地同步时也能命中
+        maven { url = 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url = 'https://maven.aliyun.com/repository/public' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
